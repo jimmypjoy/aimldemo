@@ -1,10 +1,8 @@
 import logging
 
-from config.settings import get_settings
 from llm.llm_client import LLMClient
 
 logger = logging.getLogger(__name__)
-settings = get_settings()
 
 _client = LLMClient()
 
@@ -51,7 +49,6 @@ async def market_capitalization_web_search(company_name: str) -> str:
     result = await _client.invoke(
         prompt=_SYSTEM_PROMPT,
         query=f"What is the current market capitalization of {company_name}?",
-        model=settings.web_search_model,
         use_web_search=True,
     )
 

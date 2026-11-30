@@ -2,15 +2,14 @@
 <html class="no-js" lang="en" dir="ltr">
 
 <head>
+    
     <script defer
             file-types="bz2,chm,dmg,exe,gz,json,msi,msix,pdf,pkg,tgz,xz,zip"
             data-domain="python.org"
             src="https://analytics.python.org/js/script.file-downloads.outbound-links.js"></script>
+    
 
     <meta charset="utf-8">
-
-    <link rel="prefetch" href="//ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js">
-    <link rel="prefetch" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js">
 
     <meta name="application-name" content="Python.org">
     <meta name="apple-mobile-web-app-title" content="Python.org">
@@ -21,19 +20,14 @@
     <meta name="HandheldFriendly" content="True">
     <meta name="format-detection" content="telephone=no">
 
-    <script async
-            src="https://media.ethicalads.io/media/client/v1.4.0/ethicalads.min.js"
-            integrity="sha256-U3hKDidudIaxBDEzwGJApJgPEf2mWk6cfMWghrAa6i0= sha384-UcmsCqcNRSLW/dV3Lo1oCi2/VaurXbib6p4HyUEOeIa/4OpsrnucrugAefzVZJfI sha512-q4t1L4xEjGV2R4hzqCa41P8jrgFUS8xTb8rdNv4FGvw7FpydVj/kkxBJHOiaoxHa8olCcx1Slk9K+3sNbsM4ug=="
-            crossorigin="anonymous"
-    ></script>
     <script src="/static/js/libs/modernizr.js"></script>
 
-    <link href="/static/stylesheets/style.c4f369bed0d3.css" rel="stylesheet" type="text/css" media="all" title="default" />
-    <link href="/static/stylesheets/mq.a4feecea96fa.css" rel="stylesheet" type="text/css" media="not print, braille, embossed, speech, tty" />
+    <link href="/static/stylesheets/style.6cb9f297dd80.css" rel="stylesheet" type="text/css" media="all" title="default" />
+    <link href="/static/stylesheets/mq.ab4b4ea88926.css" rel="stylesheet" type="text/css" media="not print, braille, embossed, speech, tty" />
     <link href="/static/stylesheets/font-awesome.bf0c425cdb73.css" rel="stylesheet" type="text/css" media="screen" />
     
 
-    <link rel="stylesheet" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
 
     
     <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
@@ -233,8 +227,6 @@
     
         <li class="tier-2 element-4" role="menuitem"><a href="/about/help/" title="">Help</a></li>
     
-        <li class="tier-2 element-5" role="menuitem"><a href="http://brochure.getpython.info/" title="">Python Brochure</a></li>
-    
 </ul>
 
         
@@ -285,7 +277,7 @@
     
         <li class="tier-2 element-2" role="menuitem"><a href="/doc/av" title="">Audio/Visual Talks</a></li>
     
-        <li class="tier-2 element-3" role="menuitem"><a href="https://wiki.python.org/moin/BeginnersGuide" title="">Beginner&#x27;s Guide</a></li>
+        <li class="tier-2 element-3" role="menuitem"><a href="https://wiki.python.org/python/getting-started/BeginnersGuide.html" title="">Beginner&#x27;s Guide</a></li>
     
         <li class="tier-2 element-4" role="menuitem"><a href="https://docs.python.org/3/faq/" title="">FAQ</a></li>
     
@@ -383,11 +375,13 @@
     
         <li class="tier-2 element-2" role="menuitem"><a href="/psf/newsletter/" title="Python Software Foundation Newsletter">PSF Newsletter</a></li>
     
-        <li class="tier-2 element-3" role="menuitem"><a href="http://pyfound.blogspot.com/" title="PSF Blog">PSF News</a></li>
+        <li class="tier-2 element-3" role="menuitem"><a href="https://pyfound.blogspot.com" title="PSF Blog">PSF News</a></li>
     
-        <li class="tier-2 element-4" role="menuitem"><a href="http://pycon.blogspot.com/" title="PyCon Blog">PyCon US News</a></li>
+        <li class="tier-2 element-4" role="menuitem"><a href="https://pycon.blogspot.com/" title="PyCon Blog">PyCon US News</a></li>
     
-        <li class="tier-2 element-5" role="menuitem"><a href="http://planetpython.org/" title="Planet Python">News from the Community</a></li>
+        <li class="tier-2 element-5" role="menuitem"><a href="https://blog.python.org" title="News and updates from the Python core team">Python Insider</a></li>
+    
+        <li class="tier-2 element-6" role="menuitem"><a href="https://planetpython.org/" title="Planet Python">News from the Community</a></li>
     
 </ul>
 
@@ -442,6 +436,61 @@
             <ul class="slides menu">
                 
                 <li>
+                    <div class="slide-code"><pre><code><span class="go"># Write Fibonacci series up to n</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">fib</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span>
+<span class="gp">... </span>    <span class="k">while</span> <span class="n">a</span> <span class="o">&lt;</span> <span class="n">n</span><span class="p">:</span>
+<span class="gp">... </span>        <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">' '</span><span class="p">)</span>
+<span class="gp">... </span>        <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">b</span><span class="p">,</span> <span class="n">a</span><span class="o">+</span><span class="n">b</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">()</span>
+<span class="gp">...</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fib</span><span class="p">(</span><span class="mi">1000</span><span class="p">)</span>
+<span class="go">0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987</span>
+</code></pre></div>
+                    <div class="slide-copy"><h1>Functions Defined</h1>
+<p>The core of extensible programming is defining functions.
+Python allows mandatory and optional arguments, keyword arguments,
+and even arbitrary argument lists.
+<a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions" rel="noopener noreferrer">More about defining functions</a></p></div>
+                </li>
+                
+                <li>
+                    <div class="slide-code"><pre><code><span class="go"># For loop on a list</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">8</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">product</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">number</span> <span class="ow">in</span> <span class="n">numbers</span><span class="p">:</span>
+<span class="gp">... </span>    <span class="n">product</span> <span class="o">=</span> <span class="n">product</span> <span class="o">*</span> <span class="n">number</span>
+<span class="gp">...</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s1">'The product is:'</span><span class="p">,</span> <span class="n">product</span><span class="p">)</span>
+<span class="go">The product is: 384</span>
+</code></pre></div>
+                    <div class="slide-copy"><h1>All the Flow You’d Expect</h1>
+<p>Python knows the usual control flow statements that other
+languages speak — <code>if</code>, <code>for</code>,
+<code>while</code> and <code>range</code> — with some of
+its own twists, of course.
+<a href="https://docs.python.org/3/tutorial/controlflow.html" rel="noopener noreferrer">More control flow tools</a></p></div>
+                </li>
+                
+                <li>
+                    <div class="slide-code"><pre><code><span class="go"># List comprehensions</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Banana'</span><span class="p">,</span> <span class="s1">'Apple'</span><span class="p">,</span> <span class="s1">'Lime'</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">loud_fruits</span> <span class="o">=</span> <span class="p">[</span><span class="n">fruit</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span> <span class="k">for</span> <span class="n">fruit</span> <span class="ow">in</span> <span class="n">fruits</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">loud_fruits</span><span class="p">)</span>
+<span class="go">['BANANA', 'APPLE', 'LIME']</span>
+
+<span class="go"># List and the enumerate function</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">list</span><span class="p">(</span><span class="nb">enumerate</span><span class="p">(</span><span class="n">fruits</span><span class="p">))</span>
+<span class="go">[(0, 'Banana'), (1, 'Apple'), (2, 'Lime')]</span>
+</code></pre></div>
+                    <div class="slide-copy"><h1>Compound Data Types</h1>
+<p>Lists (known as arrays in other languages) are one of the
+compound data types that Python understands. Lists can be indexed,
+sliced and manipulated with other built-in functions.
+<a href="https://docs.python.org/3/tutorial/introduction.html#lists" rel="noopener noreferrer">More about lists</a></p></div>
+                </li>
+                
+                <li>
                     <div class="slide-code"><pre><code><span class="go"># Simple arithmetic</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="mi">1</span> <span class="o">/</span> <span class="mi">2</span>
 <span class="go">0.5</span>
@@ -453,67 +502,31 @@
 <span class="go">5</span>
 </code></pre></div>
                     <div class="slide-copy"><h1>Intuitive Interpretation</h1>
-<p>Calculations are simple with Python, and expression syntax is straightforward: the operators <code>+</code>, <code>-</code>, <code>*</code> and <code>/</code> work as expected; parentheses <code>()</code> can be used for grouping. <a href="http://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator">More about simple math functions in Python&nbsp;3</a>.</p></div>
-                </li>
-                
-                <li>
-                    <div class="slide-code"><pre><code><span class="go"># Python 3: List comprehensions</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">fruits</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Banana&#39;</span><span class="p">,</span> <span class="s1">&#39;Apple&#39;</span><span class="p">,</span> <span class="s1">&#39;Lime&#39;</span><span class="p">]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">loud_fruits</span> <span class="o">=</span> <span class="p">[</span><span class="n">fruit</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span> <span class="k">for</span> <span class="n">fruit</span> <span class="ow">in</span> <span class="n">fruits</span><span class="p">]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">loud_fruits</span><span class="p">)</span>
-<span class="go">[&#39;BANANA&#39;, &#39;APPLE&#39;, &#39;LIME&#39;]</span>
-
-<span class="go"># List and the enumerate function</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">list</span><span class="p">(</span><span class="nb">enumerate</span><span class="p">(</span><span class="n">fruits</span><span class="p">))</span>
-<span class="go">[(0, &#39;Banana&#39;), (1, &#39;Apple&#39;), (2, &#39;Lime&#39;)]</span>
-</code></pre></div>
-                    <div class="slide-copy"><h1>Compound Data Types</h1>
-<p>Lists (known as arrays in other languages) are one of the compound data types that Python understands. Lists can be indexed, sliced and manipulated with other built-in functions. <a href="//docs.python.org/3/tutorial/introduction.html#lists">More about lists in Python&nbsp;3</a></p></div>
-                </li>
-                
-                <li>
-                    <div class="slide-code"><pre><code><span class="go"># For loop on a list</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">8</span><span class="p">]</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">product</span> <span class="o">=</span> <span class="mi">1</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">number</span> <span class="ow">in</span> <span class="n">numbers</span><span class="p">:</span>
-<span class="gp">... </span>   <span class="n">product</span> <span class="o">=</span> <span class="n">product</span> <span class="o">*</span> <span class="n">number</span>
-<span class="gp">... </span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The product is:&#39;</span><span class="p">,</span> <span class="n">product</span><span class="p">)</span>
-<span class="go">The product is: 384</span>
-</code></pre></div>
-                    <div class="slide-copy"><h1>All the Flow You&rsquo;d Expect</h1>
-<p>Python knows the usual control flow statements that other languages speak &mdash; <code>if</code>, <code>for</code>, <code>while</code> and <code>range</code> &mdash; with some of its own twists, of course. <a href="//docs.python.org/3/tutorial/controlflow.html">More control flow tools in Python&nbsp;3</a></p></div>
-                </li>
-                
-                <li>
-                    <div class="slide-code"><pre><code><span class="go"># Python 3: Fibonacci series up to n</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">fib</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
-<span class="gp">&gt;&gt;&gt; </span>    <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span>
-<span class="gp">&gt;&gt;&gt; </span>    <span class="k">while</span> <span class="n">a</span> <span class="o">&lt;</span> <span class="n">n</span><span class="p">:</span>
-<span class="gp">&gt;&gt;&gt; </span>        <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span>        <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">b</span><span class="p">,</span> <span class="n">a</span><span class="o">+</span><span class="n">b</span>
-<span class="gp">&gt;&gt;&gt; </span>    <span class="nb">print</span><span class="p">()</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">fib</span><span class="p">(</span><span class="mi">1000</span><span class="p">)</span>
-<span class="go">0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987</span>
-</code></pre></div>
-                    <div class="slide-copy"><h1>Functions Defined</h1>
-<p>The core of extensible programming is defining functions. Python allows mandatory and optional arguments, keyword arguments, and even arbitrary argument lists. <a href="//docs.python.org/3/tutorial/controlflow.html#defining-functions">More about defining functions in Python&nbsp;3</a></p></div>
+<p>Calculations are simple with Python, and expression syntax is
+straightforward: the operators <code>+</code>, <code>-</code>,
+<code>*</code> and <code>/</code> work as expected; parentheses
+<code>()</code> can be used for grouping.
+<a href="https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator" rel="noopener noreferrer">More about simple math functions</a>.</p></div>
                 </li>
                 
                 <li>
                     <div class="slide-code"><pre><code><span class="go"># Simple output (with Unicode)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello, I&#39;m Python!&quot;</span><span class="p">)</span>
-<span class="go">Hello, I&#39;m Python!</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s2">"Hello, I'm Python!"</span><span class="p">)</span>
+<span class="go">Hello, I'm Python!</span>
 
 <span class="go"># Input, assignment</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s1">&#39;What is your name?</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Hi, </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">.&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">name</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s1">'What is your name?</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Hi, </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">.'</span><span class="p">)</span>
 <span class="go">What is your name?</span>
 <span class="go">Python</span>
 <span class="go">Hi, Python.</span>
 </code></pre></div>
                     <div class="slide-copy"><h1>Quick &amp; Easy to Learn</h1>
-<p>Experienced programmers in any other language can pick up Python very quickly, and beginners find the clean syntax and indentation structure easy to learn. <a href="//docs.python.org/3/tutorial/">Whet your appetite</a> with our Python&nbsp;3 overview.</p></div>
+<p>Experienced programmers in any other language can pick up Python very
+quickly, and beginners find the clean syntax and indentation structure
+easy to learn.
+<a href="https://docs.python.org/3/tutorial/" rel="noopener noreferrer">Whet your appetite</a>
+with our Python overview.</p></div>
                 </li>
                 
             </ul>
@@ -555,9 +568,9 @@
                     </div>
 
                     <div class="small-widget download-widget">
-                        <h2 class="widget-title"><span aria-hidden="true" class="icon-download"></span>Download</h2>
+                        <h2 class="widget-title"><span class="icon-download"></span>Download</h2>
 <p>Python source code and installers are available for download for all versions!</p>
-<p>Latest: <a href="/downloads/release/python-3146/">Python 3.14.6</a></p>
+<p>Latest: <a href="/downloads/release/python-3152/" rel="noopener noreferrer">Python 3.15.2</a></p>
                     </div>
 
                     <div class="small-widget documentation-widget">
@@ -581,30 +594,30 @@
                         <div class="shrubbery">
                         
                             <h2 class="widget-title"><span aria-hidden="true" class="icon-news"></span>Latest News</h2>
-                            <p class="give-me-more"><a href="https://blog.python.org" title="More News">More</a></p>
+                            <p class="give-me-more"><a href="/blogs/">More news</a></p>
                             
                             <ul class="menu">
                                 
                                 
                                 <li>
-<time datetime="2026-07-15T15:06:17.000002+00:00"><span class="say-no-more">2026-</span>07-15</time>
- <a href="https://pyfound.blogspot.com/2026/07/affirm-PSF-voting-status-2026.html">Affirm Your PSF Membership Voting Status</a></li>
+<time datetime="2026-11-18T17:46:23.000002+00:00"><span class="say-no-more">2026-</span>11-18</time>
+ <a href="https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html">De-fanging dangerous triggers in GitHub Actions across an organization</a></li>
                                 
                                 <li>
-<time datetime="2026-07-09T18:11:06.000003+00:00"><span class="say-no-more">2026-</span>07-09</time>
- <a href="https://pyfound.blogspot.com/2026/07/the-psf-d-workgroup-are-starting-office.html">The PSF D&amp;I Workgroup Are Starting Office Hours in July!</a></li>
+<time datetime="2026-11-16T00:00:00+00:00"><span class="say-no-more">2026-</span>11-16</time>
+ <a href="https://blog.python.org/2026/11/transifex-sponsors-python-docs/">XTM Transifex sponsors Python’s documentation translations</a></li>
                                 
                                 <li>
-<time datetime="2026-07-09T15:09:35.000003+00:00"><span class="say-no-more">2026-</span>07-09</time>
- <a href="https://mailchi.mp/python/python-software-foundation-july-2024-newsletter-19888023">PSF News: Security, Elections, and PyCon US 2026 🌴🐍</a></li>
+<time datetime="2026-11-13T13:40:42.000004+00:00"><span class="say-no-more">2026-</span>11-13</time>
+ <a href="https://pyfound.blogspot.com/2026/11/python-is-for-everyone-join-in-psf-year.html">Python is for everyone: Join in the PSF year-end fundraiser &amp; membership drive!</a></li>
                                 
                                 <li>
-<time datetime="2026-07-02T13:07:22.000003+00:00"><span class="say-no-more">2026-</span>07-02</time>
- <a href="https://pyfound.blogspot.com/2026/07/thinking-about-running-for-psf-board.html">Thinking about running for the PSF Board? Let’s talk!</a></li>
+<time datetime="2026-11-10T00:00:00.000001+00:00"><span class="say-no-more">2026-</span>11-10</time>
+ <a href="https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/">Python 3.16.0 alpha 2 is now available</a></li>
                                 
                                 <li>
-<time datetime="2026-06-29T17:58:01+00:00"><span class="say-no-more">2026-</span>06-29</time>
- <a href="https://pyfound.blogspot.com/2026/06/packaging-council-inaugural-election.html">Python Packaging Council Inaugural Election Dates</a></li>
+<time datetime="2026-11-05T14:05:46.000003+00:00"><span class="say-no-more">2026-</span>11-05</time>
+ <a href="https://pyfound.blogspot.com/2026/11/how-python-ecosystem-responded-to.html">How the Python ecosystem responded to the eMudhra intermediate compromise</a></li>
                                 
                             </ul>
                         </div><!-- end .shrubbery -->
@@ -623,32 +636,32 @@
                                 
                                 
                                 <li>
-<time datetime="2026-07-18T00:00:00+00:00"><span class="say-no-more">2026-</span>07-18</time>
- <a href="/events/python-events/2146/">EuroSciPy 2026</a></li>
+<time datetime="2026-11-25T00:00:00+00:00"><span class="say-no-more">2026-</span>11-25</time>
+ <a href="/events/python-user-group/2251/">IndyPy: Django &amp; FastAPI: What&#x27;s Next?</a></li>
                                 
                                 
                                 
                                 <li>
-<time datetime="2026-07-24T00:00:00+00:00"><span class="say-no-more">2026-</span>07-24</time>
- <a href="/events/python-events/2179/">PyData PyCon Armenia 2026</a></li>
+<time datetime="2026-11-26T00:00:00+00:00"><span class="say-no-more">2026-</span>11-26</time>
+ <a href="/events/python-events/2184/">Python E-Commerce Forum</a></li>
                                 
                                 
                                 
                                 <li>
-<time datetime="2026-07-25T00:00:00+00:00"><span class="say-no-more">2026-</span>07-25</time>
- <a href="/events/python-events/2137/">PyOhio 2026</a></li>
+<time datetime="2026-12-10T00:00:00+00:00"><span class="say-no-more">2026-</span>12-10</time>
+ <a href="/events/python-user-group/2248/">Python Camp Workshop</a></li>
                                 
                                 
                                 
                                 <li>
-<time datetime="2026-08-15T00:00:00+00:00"><span class="say-no-more">2026-</span>08-15</time>
- <a href="/events/python-events/2176/">PyCon Korea 2026</a></li>
+<time datetime="2026-12-12T00:00:00+00:00"><span class="say-no-more">2026-</span>12-12</time>
+ <a href="/events/python-events/2257/">PyCon mini Tokyo 2026</a></li>
                                 
                                 
                                 
                                 <li>
-<time datetime="2026-08-20T00:00:00+00:00"><span class="say-no-more">2026-</span>08-20</time>
- <a href="/events/python-events/2177/">PyCon Latam 2026</a></li>
+<time datetime="2026-12-19T00:00:00+00:00"><span class="say-no-more">2026-</span>12-19</time>
+ <a href="/events/python-events/2200/">SciPy India 2026</a></li>
                                 
                                 
                             </ul>
@@ -672,17 +685,19 @@
                             <p class="give-me-more"><a href="/success-stories/" title="More Success Stories">More</a></p>
 
                             
-                            <div class="success-story-item" id="success-story-1101">
+                            <div class="success-story-item" id="success-story-1256">
 
                             <blockquote>
-                                <a href="/success-stories/a-startup-healthcare-tech-firm-is-now-poised-for-the-future/">“We feel much better equipped now to handle the challenges. And if we run into an issue, we’ll come to Caktus to hammer it out,&quot; said Stephen Johnston, VP of Engineering, at Force Therapeutics.</a>
+                                <a href="/success-stories/building-robust-codebases-with-pythons-type-annotations/">Maintaining our ever-evolving Python codebase poses an intricate challenge: how do we make updates to reflect the changing rules and regulations of 200+ global markets without compromising access to the systems that our engineers and traders use on a daily basis? While an inner layer of shared business logic enables coherency in our codebase performance, it also means small regulatory changes can impact many systems.
+
+In this article, Python Engineer John Lekberg details how we use Python type annotations to minimize the time and risk involved in manual verification.</a>
                             </blockquote>
 
                             <table class="quote-from">
                                 <tbody>
                                     <tr>
                                         
-                                        <td><p><a href="/success-stories/a-startup-healthcare-tech-firm-is-now-poised-for-the-future/">A Startup Healthcare Tech Firm Is Now Poised for the Future</a> <em>by Caktus Group</em></p></td>
+                                        <td><p><a href="/success-stories/building-robust-codebases-with-pythons-type-annotations/">Building Robust Codebases with Python&#x27;s Type Annotations</a> <em>by John Lekberg</em></p></td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -774,8 +789,6 @@
     
         <li class="tier-2 element-4" role="treeitem"><a href="/about/help/" title="">Help</a></li>
     
-        <li class="tier-2 element-5" role="treeitem"><a href="http://brochure.getpython.info/" title="">Python Brochure</a></li>
-    
 </ul>
 
         
@@ -822,7 +835,7 @@
     
         <li class="tier-2 element-2" role="treeitem"><a href="/doc/av" title="">Audio/Visual Talks</a></li>
     
-        <li class="tier-2 element-3" role="treeitem"><a href="https://wiki.python.org/moin/BeginnersGuide" title="">Beginner&#x27;s Guide</a></li>
+        <li class="tier-2 element-3" role="treeitem"><a href="https://wiki.python.org/python/getting-started/BeginnersGuide.html" title="">Beginner&#x27;s Guide</a></li>
     
         <li class="tier-2 element-4" role="treeitem"><a href="https://docs.python.org/3/faq/" title="">FAQ</a></li>
     
@@ -914,11 +927,13 @@
     
         <li class="tier-2 element-2" role="treeitem"><a href="/psf/newsletter/" title="Python Software Foundation Newsletter">PSF Newsletter</a></li>
     
-        <li class="tier-2 element-3" role="treeitem"><a href="http://pyfound.blogspot.com/" title="PSF Blog">PSF News</a></li>
+        <li class="tier-2 element-3" role="treeitem"><a href="https://pyfound.blogspot.com" title="PSF Blog">PSF News</a></li>
     
-        <li class="tier-2 element-4" role="treeitem"><a href="http://pycon.blogspot.com/" title="PyCon Blog">PyCon US News</a></li>
+        <li class="tier-2 element-4" role="treeitem"><a href="https://pycon.blogspot.com/" title="PyCon Blog">PyCon US News</a></li>
     
-        <li class="tier-2 element-5" role="treeitem"><a href="http://planetpython.org/" title="Planet Python">News from the Community</a></li>
+        <li class="tier-2 element-5" role="treeitem"><a href="https://blog.python.org" title="News and updates from the Python core team">Python Insider</a></li>
+    
+        <li class="tier-2 element-6" role="treeitem"><a href="https://planetpython.org/" title="Planet Python">News from the Community</a></li>
     
 </ul>
 
@@ -1009,15 +1024,15 @@
     </div><!-- end #touchnav-wrapper -->
 
     
-    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>
-    <script>window.jQuery || document.write('<script src="/static/js/libs/jquery-1.8.2.min.js"><\/script>')</script>
-    <script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
-    <script>window.jQuery || document.write('<script src="/static/js/libs/jquery-ui-1.12.1.min.js"><\/script>')</script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>
+    <script nonce="yqiWQLQPb/32rRpUhYw6KA==">window.jQuery || document.write('<script src="/static/js/libs/jquery-1.8.2.min.js"><\/script>')</script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+    <script nonce="yqiWQLQPb/32rRpUhYw6KA==">window.jQuery || document.write('<script src="/static/js/libs/jquery-ui-1.12.1.min.js"><\/script>')</script>
 
     <script src="/static/js/libs/masonry.pkgd.min.js"></script>
     <script src="/static/js/libs/html-includes.js"></script>
 
-    <script type="text/javascript" src="/static/js/main-min.e1f3949ae225.js" charset="utf-8"></script>
+    <script type="text/javascript" src="/static/js/main-min.b1e587ad1920.js" charset="utf-8"></script>
     
 
     

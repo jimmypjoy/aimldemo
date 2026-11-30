@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<employees>
+    <employee id="101" active="true">
+        <salary>150000</salary>
+        <department>Technology</department>
+    </employee>
+    <employee id="102">
+        <name>Mary</name>
+        <salary>120000</salary>
+    </employee>
+</employees>

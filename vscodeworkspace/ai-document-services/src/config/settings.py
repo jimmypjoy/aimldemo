@@ -12,7 +12,6 @@ class Settings(BaseSettings):
     )
 
     database_url: str = "postgresql+asyncpg://postgres:password@localhost:5432/postgres"
-    openai_api_key: str = ""
     embedding_model: str = "text-embedding-3-small"
     documents_base_path: str = r"C:\workspace\agentic-ai\testdocuments"
     chunk_size: int = 500

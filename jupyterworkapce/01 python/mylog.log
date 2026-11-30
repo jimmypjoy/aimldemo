@@ -81,3 +81,9 @@ ERROR:ipykernel.comm:No such comm target registered: jupyter.widget.control
 WARNING:Comm:No such comm: f954bca7-28dc-428d-b4fb-e07f71f4341d
 ERROR:ipykernel.comm:No such comm target registered: jupyter.widget.control
 WARNING:Comm:No such comm: 5502d275-bfe9-484c-8bbe-64c64ecda005
+CRITICAL:root:Critical
+ERROR:root:Error
+WARNING:root:Warning
+INFO:root:Info
+INFO:Test LOGGER:Sample loging message
+ERROR:ipykernel.comm:No such comm target registered: jupyter.widget.control

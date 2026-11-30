@@ -17,11 +17,6 @@ class LLMModel(Enum):
     GPT_5_MINI = ("GPT", "gpt-5-mini")
     GPT_5_NANO = ("GPT", "gpt-5-nano")
 
-    # OpenAI web-search-grounded series (for use with use_web_search=True)
-    GPT_4O_SEARCH_PREVIEW = ("GPT", "gpt-4o-search-preview")
-    GPT_4O_MINI_SEARCH_PREVIEW = ("GPT", "gpt-4o-mini-search-preview")
-    GPT_5_SEARCH_API = ("GPT", "gpt-5-search-api")
-
     # Google Gemini 3.1 series
     GEMINI_3_1_PRO_PREVIEW = ("GEMINI", "gemini-3.1-pro-preview")
 

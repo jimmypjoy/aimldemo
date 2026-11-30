@@ -2,18 +2,23 @@ fastapi>=0.111.0
 uvicorn[standard]>=0.29.0
 openai>=1.30.0
 google-genai>=1.0.0
-langfuse>=4.15.0
-# Pinned to the version range compatible with both langfuse (>=1.33.1,<2) and
-# google-adk (>=1.39,<=1.42.1) when installed in the same shared environment
-# as adk-agent-demo.
-opentelemetry-api==1.42.1
-opentelemetry-sdk==1.42.1
-opentelemetry-exporter-otlp-proto-http==1.42.1
-opentelemetry-exporter-otlp-proto-grpc==1.42.1
-opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-httpx
-opentelemetry-instrumentation-logging
 python-dotenv>=1.0.0
 pydantic>=2.0.0
 streamlit>=1.35.0
 requests>=2.32.0
+# No-code OpenTelemetry: the app is started under `opentelemetry-instrument`
+# (see server.py) and configured by the OTEL_* settings in .env. LLM calls are
+# traced by the GenAI instrumentations; Langfuse receives them from the Alloy
+# collector, not from an SDK in this app.
+# Pinned to the newest versions google-adk (opentelemetry <=1.42.1) allows in
+# the shared environment.
+opentelemetry-distro==0.63b1
+opentelemetry-exporter-otlp-proto-grpc==1.42.1
+opentelemetry-instrumentation-fastapi==0.63b1
+opentelemetry-instrumentation-httpx==0.63b1
+opentelemetry-instrumentation-logging==0.63b1
+opentelemetry-instrumentation-openai-v2==2.3b0
+# openai-v2 2.3b0 calls the wrapt 1.x API; under wrapt 2 it fails and stops
+# every instrumentation loaded after it.
+wrapt>=1.17,<2
+opentelemetry-instrumentation-google-genai==0.7b1

@@ -12,10 +12,8 @@ class Settings(BaseSettings):
     )
 
     mcp_host: str = "127.0.0.1"
-    mcp_port: int = 3001
     document_service_url: str = "http://127.0.0.1:8001"
     llm_service_url: str = "http://127.0.0.1:8000"
-    web_search_model: str = "gpt-5-search-api"
 
 
 @lru_cache

@@ -1,8 +1,5 @@
 from opentelemetry import metrics
 
-# Must be created after setup_telemetry() has called metrics.set_meter_provider(),
-# so this module is only imported (directly or transitively) from code paths
-# that run after app.py's setup_telemetry("ai-document-services") call.
 _meter = metrics.get_meter("ai-document-services")
 
 documents_ingested_total = _meter.create_counter(

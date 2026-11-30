@@ -1,9 +1,23 @@
 import os
+import subprocess
 import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "src"))
+from dotenv import load_dotenv
 
-import uvicorn
+_project_dir = os.path.dirname(os.path.abspath(__file__))
+
+# opentelemetry-instrument reads the OTEL_* settings from the environment when
+# it starts, before any app code runs, so .env has to be loaded here and
+# inherited by the instrumented child process. uvicorn's --reload is not used:
+# the reloader's worker process is not reliably auto-instrumented.
+load_dotenv(os.path.join(_project_dir, ".env"))
 
 if __name__ == "__main__":
-    uvicorn.run("app:app", host="127.0.0.1", port=8001, reload=True)
+    sys.exit(subprocess.call(
+        [
+            "opentelemetry-instrument",
+            sys.executable, "-m", "uvicorn", "app:app",
+            "--app-dir", "src", "--host", "127.0.0.1", "--port", "8001",
+        ],
+        cwd=_project_dir,
+    ))

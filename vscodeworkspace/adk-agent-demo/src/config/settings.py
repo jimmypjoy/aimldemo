@@ -12,7 +12,6 @@ class Settings(BaseSettings):
     )
 
     mcp_server_url: str = "http://127.0.0.1:3001"
-    adk_port: int = 8080
     agent_model: str = "gemini-3.1-pro-preview"
 
 

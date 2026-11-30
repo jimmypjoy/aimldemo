@@ -13,8 +13,9 @@ _client = httpx.AsyncClient(base_url=settings.llm_service_url, timeout=60.0)
 
 class LLMClient:
 
-    async def invoke(self, prompt: str, query: str, model: str, use_web_search: bool = False) -> str:
-        logger.info("LLMClient.invoke ENTRY | model=%s use_web_search=%s", model, use_web_search)
+    async def invoke(self, prompt: str, query: str, use_web_search: bool = False) -> str:
+        """Call ai-llm-services, which picks the model (no llm_model is sent)."""
+        logger.info("LLMClient.invoke ENTRY | use_web_search=%s", use_web_search)
         start = time.perf_counter()
         try:
             resp = await _client.post(
@@ -22,7 +23,6 @@ class LLMClient:
                 json={
                     "query": query,
                     "prompt": prompt,
-                    "llm_model": model,
                     "use_web_search": use_web_search,
                 },
             )
@@ -33,10 +33,10 @@ class LLMClient:
             if not data.get("success"):
                 raise RuntimeError(data.get("exception_message") or "LLM invocation failed")
 
-            logger.info("LLMClient.invoke EXIT | model=%s time=%.3fs", model, elapsed)
+            logger.info("LLMClient.invoke EXIT | model=%s time=%.3fs", data.get("llm_model"), elapsed)
             return data["llm_response"]
         except Exception as exc:
             elapsed = time.perf_counter() - start
-            logger.error("LLMClient.invoke FAILED | model=%s time=%.3fs error=%s",
-                         model, elapsed, exc, exc_info=True)
+            logger.error("LLMClient.invoke FAILED | time=%.3fs error=%s",
+                         elapsed, exc, exc_info=True)
             raise
